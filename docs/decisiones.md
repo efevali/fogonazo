@@ -8,6 +8,7 @@ Por qué la colección es como es: cada decisión vigente con su fecha y su moti
 ## Método
 
 - **Primero boceto, siempre** (3/10). Antes de cambiar diseño, interfaz o sonido, un boceto para aprobar. Los arreglos de errores y lo ya acordado se aplican directo, y también lo que Producto pida implementar sin boceto.
+- **Antes de empezar, qué es inamovible y qué se puede adaptar** (23/12). Se acordó después de una prueba de la sala en 3D: se calcó la distribución de la imagen de Gemini a costa de la lógica del espacio (hojas dentro de la pared, almohadones dentro del sillón), cuando importaba más que la geometría fuera posible.
 - **De lo general a lo particular** (26/10). La estructura se define antes que las pantallas, y las pantallas antes que los detalles.
 - **GitHub como única fuente de verdad** (4/10), con el mismo método que Kasa. Repositorio público. *Descartado:* la bitácora en claude.ai, que reemplazó.
 - **Sin duplicados, y lo superado se borra** (27/10). La documentación se reorganizó para la colección y se purgó de lo superado, con la aprobación de Producto, para que lo que se lee esté vigente. Lo borrado queda en el historial de Git.
