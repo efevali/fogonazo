@@ -28,11 +28,23 @@ Qué hay en cada carpeta está en el [README](README.md); qué es la colección,
 Criterios que valen siempre:
 
 - **Primero se conversa y se acuerda, después se implementa.** Nada se cambia en el código en el momento de la revisión.
+- **Antes de empezar, qué es inamovible y qué se puede adaptar.** Vale para cualquier trabajo (ver «Qué es inamovible»).
 - **Primero boceto, siempre.** Antes de cambiar diseño, interfaz o sonido se muestra un boceto para aprobar. Los arreglos de errores y los ajustes ya acordados se aplican directo, y también lo que Producto pida implementar sin boceto.
 - **De lo general a lo particular.** La estructura se define antes que las pantallas, y las pantallas antes que los detalles.
 - **Lo visual se aprueba viéndolo, al tamaño del teléfono; el sonido, escuchándolo**, en una página de prueba con las opciones.
 - **Implementación integral**: no se publica nada aislado ni se dejan cabos sueltos.
 - **Sin duplicados**: lo que está en el juego o en este repositorio no se guarda aparte. Lo superado se borra, con la aprobación de Producto: queda en el historial de Git.
+
+## Qué es inamovible
+
+Antes de empezar un trabajo, o junto con su boceto, Desarrollo propone en pocas líneas, y Producto corrige lo que no le cierre:
+
+- **Inamovible:** lo que no se toca, aunque complique el resto.
+- **Adaptable:** lo que puede cambiar, y hasta dónde.
+- **Qué manda si chocan:** el orden de prioridad.
+- **Criterios anteriores:** cuáles de las decisiones ya tomadas valen para este trabajo y cuáles se sueltan. Algunas son de fondo; otras resolvieron un caso puntual. Si no está claro de qué tipo es una, se pregunta.
+
+Una referencia o un «tal cual» no es inamovible por sí solo: se pregunta qué aspecto importa. Si a mitad de camino algo inamovible choca con otra cosa, se para y se consulta; si cambia algo adaptable, se sigue y se avisa al entregar. En los trabajos chicos alcanza con una línea.
 
 ## Qué va directo a `main`
 
