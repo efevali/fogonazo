@@ -65,6 +65,7 @@ Hace falta Node 18 o más nuevo; para las capturas, `npm install` y, la primera 
 - `herramientas/persona.js`: el bot persona de Fogonazo; `ajustar` saca sus pesos de uno o más registros de partidas y `comparar` simula al bot de siempre y al persona en los niveles jugados y los compara con los resultados reales (ver [`docs/fogonazo/README.md`](docs/fogonazo/README.md#dificultad-estrellas-y-récords)).
 - `herramientas/medir.js`, `modos.js`, `bots.js` y `ayuda_piezas.js`: la tasa de victoria con los valores actuales, cómo quedan los modos de dificultad (victorias y estrellas), la comparación entre bots y el efecto de la ayuda de piezas del pedido en cada modo.
 - `herramientas/sala/`: los dibujos con código de los bocetos (`escena-banco.html`, `escena-instrumento*.html`, `arte-s10.js`, `catalogo-s10.html`, `referencia-p005.html`) y los recortes de las imágenes sobre magenta (`piezas.py` y `obstaculos.py`, con Python, Pillow, NumPy y SciPy).
+- `herramientas/pruebas-imagenes/`: las fuentes de las pruebas de imágenes hechas con código, las gotas en el vidrio y la sala en 3D ([cómo usarlas](herramientas/pruebas-imagenes/README.md)).
 
 ## Cómo se publica una versión
 
